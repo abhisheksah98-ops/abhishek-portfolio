@@ -3,105 +3,203 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Abhishek Kumar | Elite GA4 & GTM Consultant</title>
+<title>Abhishek Kumar | GA4 & GTM Analytics Consultant</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif}
 body{background:#0b0f19;color:#fff;overflow-x:hidden}
+
 .container{max-width:1200px;margin:auto;padding:60px 20px}
+
+nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:60px}
+nav h3{font-weight:700}
+nav a{color:#cbd5e1;text-decoration:none;margin-left:20px}
+
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:60px;padding-bottom:80px}
+.hero img{width:100%;border-radius:20px}
+
 h1{font-size:56px;font-weight:800;line-height:1.1;background:linear-gradient(90deg,#4f46e5,#06b6d4);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+
 h2{font-size:34px;margin-bottom:25px;font-weight:700}
+
 p{color:#cbd5e1;line-height:1.7}
-.btn{display:inline-block;padding:14px 28px;border-radius:50px;text-decoration:none;font-weight:600;margin:10px 10px 0 0;transition:0.3s}
-.primary{background:linear-gradient(90deg,#4f46e5,#06b6d4);color:#fff;box-shadow:0 10px 30px rgba(79,70,229,0.4)}
-.primary:hover{transform:translateY(-3px)}
+
+.btn{display:inline-block;padding:14px 28px;border-radius:50px;text-decoration:none;font-weight:600;margin-top:20px;margin-right:10px}
+
+.primary{background:linear-gradient(90deg,#4f46e5,#06b6d4);color:#fff}
+
 .outline{border:1px solid #334155;color:#fff}
-.card{background:rgba(255,255,255,0.05);backdrop-filter:blur(10px);padding:30px;border-radius:20px;border:1px solid rgba(255,255,255,0.08);transition:0.3s}
-.card:hover{transform:translateY(-6px);border-color:#4f46e5}
-.grid{display:grid;gap:30px}
-.grid-3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
-.grid-2{grid-template-columns:repeat(auto-fit,minmax(350px,1fr))}
-.hero{padding-top:120px;padding-bottom:100px;text-align:center}
-.badge{display:inline-block;padding:8px 18px;border-radius:50px;background:rgba(79,70,229,0.15);color:#818cf8;margin-bottom:20px;font-weight:600}
-.stats{display:flex;justify-content:center;gap:60px;margin-top:50px;flex-wrap:wrap}
-.stat h3{font-size:32px;color:#06b6d4}
-input,textarea{width:100%;padding:14px;margin:12px 0;border-radius:12px;border:1px solid #334155;background:#0f172a;color:#fff}
-footer{text-align:center;margin-top:80px;padding-top:30px;border-top:1px solid #1e293b;color:#64748b}
+
 .section{margin-top:120px}
+
+.grid{display:grid;gap:30px}
+
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(350px,1fr))}
+
+.card{background:rgba(255,255,255,0.05);backdrop-filter:blur(10px);padding:30px;border-radius:18px;border:1px solid rgba(255,255,255,0.08)}
+
+.service-icon{width:50px;margin-bottom:15px}
+
+.stats{display:flex;gap:60px;margin-top:30px}
+
+.stat h3{font-size:32px;color:#06b6d4}
+
+.clients img{height:40px;opacity:0.7}
+
+.clients{display:flex;gap:50px;flex-wrap:wrap;align-items:center}
+
+.case img{width:100%;border-radius:14px;margin-bottom:15px}
+
+input,textarea{width:100%;padding:14px;margin:12px 0;border-radius:10px;border:1px solid #334155;background:#0f172a;color:#fff}
+
+footer{text-align:center;margin-top:100px;padding-top:30px;border-top:1px solid #1e293b;color:#64748b}
+
+@media(max-width:900px){
+.hero{grid-template-columns:1fr}
+.stats{flex-direction:column;gap:20px}
+}
+
 </style>
 </head>
+
 <body>
 
 <div class="container">
 
+<nav>
+<h3>Abhishek Kumar</h3>
+<div>
+<a href="#services">Services</a>
+<a href="#cases">Case Studies</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
 <section class="hero">
-<span class="badge">Now Working Independently</span>
-<h1>Turning Data Into Revenue Growth</h1>
-<p style="max-width:750px;margin:25px auto;font-size:18px">I help high-growth Shopify & D2C brands implement elite-level GA4, GTM & server-side tracking systems that unlock accurate attribution, scalable ad performance, and better business decisions.</p>
+
+<div>
+<h1>Analytics Systems That Scale Ecommerce Growth</h1>
+
+<p style="margin-top:20px;font-size:18px">I help Shopify & D2C brands implement advanced GA4, GTM, server-side tracking and marketing attribution systems so they can scale ads confidently with accurate data.</p>
+
 <a href="#contact" class="btn primary">Work With Me</a>
-<a href="https://wa.me/919717716911" target="_blank" class="btn outline">WhatsApp</a>
+<a href="https://wa.me/919717716911" class="btn outline" target="_blank">WhatsApp</a>
 
 <div class="stats">
-<div class="stat"><h3>5+ Years</h3><p>Experience</p></div>
-<div class="stat"><h3>100+ Stores</h3><p>Tracked & Optimized</p></div>
-<div class="stat"><h3>35%+</h3><p>Avg. Data Accuracy Boost</p></div>
+<div class="stat"><h3>5+ Years</h3><p>Analytics Experience</p></div>
+<div class="stat"><h3>100+ Stores</h3><p>Tracking Implemented</p></div>
+<div class="stat"><h3>35%+</h3><p>Data Accuracy Boost</p></div>
 </div>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71" alt="analytics dashboard">
+
 </section>
 
 <section class="section">
-<h2>About My Work</h2>
-<div class="grid grid-2">
-<div class="card">
-<p>I specialize in building bulletproof analytics infrastructures for ecommerce brands. From GA4 implementation to advanced server-side tagging and conversion APIs, I ensure your data is accurate, clean, and actionable.</p>
-</div>
-<div class="card">
-<p>After years of working with agencies and scaling D2C brands, I now partner directly with founders and marketing teams who want premium-level analytics systems without agency complexity.</p>
-</div>
+<h2>Trusted By Ecommerce Teams</h2>
+
+<div class="clients">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Shopify_logo_2018.svg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_Analytics_logo.svg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Google_Ads_logo.svg">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Meta_Platforms_Logo.svg">
 </div>
 </section>
 
-<section class="section">
-<h2>Premium Services</h2>
+<section class="section" id="service_atv2bur">
+<h2>Services</h2>
+
 <div class="grid grid-3">
-<div class="card">Full GA4 & GTM Architecture Setup</div>
-<div class="card">Server-Side Tagging & Conversion APIs</div>
-<div class="card">Advanced Ecommerce Event Tracking</div>
-<div class="card">Google Ads & Meta Attribution Fix</div>
-<div class="card">Tracking Audit & Debugging</div>
-<div class="card">Custom Looker Studio Dashboards</div>
+
+<div class="card">
+<h3>GA4 & GTM Setup</h3>
+<p>Complete GA4 implementation with ecommerce tracking, custom events and accurate data layer structure.</p>
+</div>
+
+<div class="card">
+<h3>Server Side Tracking</h3>
+<p>Server-side tagging with Meta Conversion API and Google Ads enhanced tracking to reduce data loss.</p>
+</div>
+
+<div class="card">
+<h3>Tracking Audit</h3>
+<p>Full analytics audit to identify broken events, duplicate purchases and attribution issues.</p>
+</div>
+
+<div class="card">
+<h3>Google Ads Conversion Tracking</h3>
+<p>Implement conversion tracking to improve bidding algorithms and campaign performance.</p>
+</div>
+
+<div class="card">
+<h3>Looker Studio Dashboards</h3>
+<p>Custom dashboards integrating GA4, Ads and Shopify data for real-time insights.</p>
+</div>
+
+<div class="card">
+<h3>Shopify Analytics Setup</h3>
+<p>Advanced ecommerce tracking optimized for Shopify stores and D2C brands.</p>
+</div>
+
 </div>
 </section>
 
-<section class="section">
-<h2>Case Impact</h2>
+<section class="section" id="cases">
+<h2>Case Studies</h2>
+
 <div class="grid grid-2">
-<div class="card">Helped a 7-figure Shopify brand eliminate duplicate purchase tracking and improve ROAS visibility by 30%.</div>
-<div class="card">Implemented Meta CAPI + Server-side tracking reducing data loss by 25% and improving campaign optimization.</div>
+
+<div class="card case">
+<img src="https://images.unsplash.com/photo-1553729459-efe14ef6055d">
+<h3>Shopify Brand Analytics Fix</h3>
+<p>Removed duplicate purchase events and rebuilt GA4 tracking architecture increasing data reliability by 35%.</p>
+</div>
+
+<div class="card case">
+<img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f">
+<h3>Server Side Tracking Setup</h3>
+<p>Implemented server-side tagging and Meta CAPI which reduced attribution loss by 25% for paid campaigns.</p>
+</div>
+
 </div>
 </section>
 
 <section class="section" id="contact">
-<h2>Let’s Build Your Tracking System</h2>
+<h2>Let's Build Your Tracking System</h2>
+
 <div class="card">
 <form id="contact-form">
+
 <input type="text" name="name" placeholder="Your Name" required>
+
 <input type="email" name="email" placeholder="Your Email" required>
+
 <textarea name="message" rows="5" placeholder="Tell me about your project" required></textarea>
-<button type="submit" class="btn primary">Send Inquiry</button>
+
+<button type="submit" class="btn primary">Send Message</button>
+
 </form>
 </div>
+
 </section>
 
 <footer>
-<p>© <span id="year"></span> Abhishek Kumar | Elite Analytics Consultant</p>
+<p>© <span id="year"></span> Abhishek Kumar | GA4 & GTM Consultant</p>
 </footer>
 
 </div>
 
 <script>
 document.getElementById("year").innerText = new Date().getFullYear();
+
 (function(){ emailjs.init("xNQBuwrG_6o-9nmjg"); })();
+
 document.getElementById("contact-form").addEventListener("submit", function(e){
  e.preventDefault();
  emailjs.sendForm("service_atv2bur","template_r69n7ub",this)
